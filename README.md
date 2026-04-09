@@ -108,7 +108,7 @@ This repository references reputable public sources such as:
 Use the following URL in your Pi-hole adlists configuration:
 
 ```text
-https://raw.githubusercontent.com/r0xd4n3t/pihole-adblock-lists/main/pihole_adlists.txt
+https://raw.githubusercontent.com/ToMyBaNe/adlist/main/pihole_adlists.txt
 ```
 
 ### Setup Steps
